@@ -1,0 +1,6 @@
+Image: d:\FYP\GitHub\KIE4031Assignment\data\dataset-resized\plastic\plastic110.jpg
+Predicted class: plastic
+Top probabilities:
+  plastic: 0.9171
+  glass: 0.0343
+  trash: 0.0192

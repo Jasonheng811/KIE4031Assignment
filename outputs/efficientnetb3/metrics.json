@@ -1,0 +1,71 @@
+{
+  "manifest": "D:\\FYP\\GitHub\\KIE4031Assignment\\data\\prepared\\manifests\\merged_manifest.csv",
+  "backbone": "efficientnetb3",
+  "img_size": 300,
+  "batch_size": 16,
+  "seed": 42,
+  "stage1_epochs": 5,
+  "stage2_epochs": 20,
+  "stage1_learning_rate": 0.001,
+  "stage2_learning_rate": 1e-05,
+  "top_unfreeze_fraction": 0.4,
+  "use_focal_loss": true,
+  "label_smoothing": 0.05,
+  "evaluate_test": true,
+  "train_samples": 1645,
+  "validation_samples": 227,
+  "test_samples": 253,
+  "class_weights": {
+    "0": 0.9357224118316269,
+    "1": 0.8461934156378601,
+    "2": 1.0966666666666667,
+    "3": 0.6905961376994123,
+    "4": 0.9138888888888889,
+    "5": 3.3847736625514404
+  },
+  "split_counts": {
+    "test": {
+      "cardboard": 41,
+      "glass": 50,
+      "metal": 41,
+      "paper": 59,
+      "plastic": 49,
+      "trash": 13
+    },
+    "train": {
+      "cardboard": 293,
+      "glass": 324,
+      "metal": 250,
+      "paper": 397,
+      "plastic": 300,
+      "trash": 81
+    },
+    "val": {
+      "cardboard": 36,
+      "glass": 48,
+      "metal": 35,
+      "paper": 56,
+      "plastic": 41,
+      "trash": 11
+    }
+  },
+  "source_counts": {
+    "test": {
+      "trashnet": 253
+    },
+    "train": {
+      "trashnet": 1645
+    },
+    "val": {
+      "realwaste": 6,
+      "trashnet": 221
+    }
+  },
+  "validation_accuracy": 0.9295154185022027,
+  "validation_macro_f1": 0.9222192349503192,
+  "validation_weighted_f1": 0.9291650344471292,
+  "test_accuracy": 0.924901185770751,
+  "test_macro_f1": 0.9009831896127077,
+  "test_weighted_f1": 0.9255098255211356,
+  "best_validation_macro_f1": 0.9222192349503192
+}

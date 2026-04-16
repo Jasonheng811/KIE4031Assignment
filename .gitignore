@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local datasets and adaptation reference materials
+data/
+reference_repo/
+
+# Generated outputs: keep only small final-result artifacts for GitHub
+outputs/*
+!outputs/efficientnetb3/
+outputs/efficientnetb3/*
+!outputs/efficientnetb3/metrics.json
+!outputs/efficientnetb3/test_classification_report.txt
+!outputs/efficientnetb3/test_confusion_matrix.png
+!outputs/efficientnetb3/training_curves.png
+!outputs/efficientnetb3/sample_prediction_plastic110.txt
+
+# Trained model binaries and converted artifacts
+*.h5
+*.keras
+*.tflite
