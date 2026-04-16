@@ -6,6 +6,7 @@ __pycache__/
 # Local datasets and adaptation reference materials
 data/
 reference_repo/
+docs/
 
 # Generated outputs: keep only small final-result artifacts for GitHub
 outputs/*
